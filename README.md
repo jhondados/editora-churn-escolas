@@ -1,5 +1,7 @@
 # 📚 Previsão de Churn de Escolas
 
+> 📚 **Study project · simulated data.** Built to explore the architecture and trade-offs; figures shown come from simulated scenarios, not from client results. Live demo: https://jhondados.github.io/portfolio/demos/editora-churn-escolas/
+
 > Prevê quais escolas/clientes de uma editora não vão renovar a adoção de livros didáticos. Identifica risco de cancelamento com meses de antecedência e recomenda ações de retenção personalizadas por escola.
 
 **🌐 Demo ao vivo (web app interativo):** https://jhondados.github.io/editora-churn-escolas/
@@ -7,7 +9,7 @@
 [![Vertical](https://img.shields.io/badge/Setor-Editoras-blue)]() [![IA](https://img.shields.io/badge/IA-Machine%20Learning-green)]() [![Demo](https://img.shields.io/badge/Demo-Interativa-orange)]() [![Made in](https://img.shields.io/badge/Made%20in-Brasil-yellow)]()
 
 ## 📊 Resultados-chave (KPIs)
-**0.93** AUC-ROC · **+31%** Retenção · **R$ 24M/ano** Receita salva · **4 meses** Antecip.
+Análise de sobrevivência · Fatores de risco por escola · Alerta antecipado · Dados simulados
 
 ## 🧠 Tecnologias de IA
 Machine Learning · Survival Analysis · SHAP · Churn Prediction
